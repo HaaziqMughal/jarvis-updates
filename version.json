@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "5.3.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.3.0.exe",
-    "notes":  "Fixed auto-restart, auto-reload, and hiding the update banner after updating."
+    "latestVersion":  "5.4.0",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.4.0.exe",
+    "notes":  "Fixed update banner staying visible after updating."
 }
