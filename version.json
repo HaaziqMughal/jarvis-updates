@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "5.2.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.2.0.exe",
-    "notes":  "Simplified login to Continue with Google only."
+    "latestVersion":  "5.3.0",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.3.0.exe",
+    "notes":  "Fixed auto-restart, auto-reload, and hiding the update banner after updating."
 }
