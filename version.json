@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "5.6.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.0.exe",
-    "notes":  "Added app install/uninstall (winget), URL file downloading, and safe Recycle Bin file/folder deletion."
+    "latestVersion":  "5.6.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.1.exe",
+    "notes":  "Fixed \u0027Open X on Google Chrome\u0027 to open directly without asking confirmation."
 }
