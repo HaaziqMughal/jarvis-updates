@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "5.6.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.1.exe",
-    "notes":  "Fixed \u0027Open X on Google Chrome\u0027 to open directly without asking confirmation."
+    "latestVersion":  "5.6.2",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.2.exe",
+    "notes":  "Fixed Chrome/browser opening websites directly instead of only opening a blank browser window."
 }
