@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "6.0.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v6.0.0.exe",
-    "notes":  "Major v6.0.0 Full Windows \u0026 Desktop Freedom update: Full Autonomy enabled by default, new windows_system_control tool (UI Automation window inspection, Windows Settings, Dark/Light mode, Wallpaper, Recycle Bin, DNS flush, Temp cleaner, Wi-Fi/Network info, Power plans, Desktop shortcuts), mouse drag, keyboard hotkeys + Enter, and 15-step autonomous desktop control."
+    "latestVersion":  "6.0.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v6.0.1.exe",
+    "notes":  "Removed unsupported --use-fake-ui-for-media-stream banner while keeping automatic microphone permission via app profile Preferences and getUserMedia."
 }
