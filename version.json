@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "5.6.2",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.2.exe",
-    "notes":  "Fixed Chrome/browser opening websites directly instead of only opening a blank browser window."
+    "latestVersion":  "5.6.3",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.3.exe",
+    "notes":  "Fixed microphone permission popup/auto-grant on all devices (desktop app window and browser)."
 }
