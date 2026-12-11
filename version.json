@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "6.2.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v6.2.0.exe",
-    "notes":  "v6.2.0: Advanced Human-Like Computer Operator — Universal Windows UI Automation (ui_interact), Browser Control (browser_control), File \u0026 Folder Operations (file_operations), Context-Aware Follow-Up Memory, Observe-\u003eThink-\u003eAct-\u003eVerify-\u003eRecover loop, and Emergency Stop."
+    "latestVersion":  "6.2.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v6.2.1.exe",
+    "notes":  "v6.2.1 Speed Boost: Fastest Gemini 2.5 Flash/Lite models prioritized first with 12s failover \u0026 15-min healthy cache, fast single-roundtrip PC actions, parallel screenshot + UI Automation in autonomous tasks, and snappier voice detection \u0026 TTS."
 }
