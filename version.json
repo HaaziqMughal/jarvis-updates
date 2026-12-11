@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "5.5.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.5.0.exe",
-    "notes":  "Added 12 interface color presets (Cobalt, Magenta, Orange, Teal, Lime, Ruby, Ice White, and more)."
+    "latestVersion":  "5.6.0",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.0.exe",
+    "notes":  "Added app install/uninstall (winget), URL file downloading, and safe Recycle Bin file/folder deletion."
 }
