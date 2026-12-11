@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "6.0.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v6.0.1.exe",
-    "notes":  "Removed unsupported --use-fake-ui-for-media-stream banner while keeping automatic microphone permission via app profile Preferences and getUserMedia."
+    "latestVersion":  "6.1.0",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v6.1.0.exe",
+    "notes":  "v6.1.0: Human-like autonomous computer operator (UI Automation + Screen Vision for opening websites \u0026 downloading games/files), Voice STT misheard-word auto-correction, and new About App section in Settings with all latest features \u0026 developer Mohammad Haaziq Mughal."
 }
