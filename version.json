@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "5.6.3",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.3.exe",
-    "notes":  "Fixed microphone permission popup/auto-grant on all devices (desktop app window and browser)."
+    "latestVersion":  "5.6.4",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v5.6.4.exe",
+    "notes":  "Explicit website requests (e.g. \u0027open X website\u0027, \u0027visit X\u0027) now open directly in Chrome without checking PC apps or asking for permission."
 }
