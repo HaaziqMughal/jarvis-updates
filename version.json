@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.2.3",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.3.exe",
-    "notes":  "v7.2.3 Vision Exact Centering, Blink \u0026 Live Audio Lip-Sync: pixel-measured dead-center Vision face framing, exact eye blinking \u0026 iris tracking, and real-time Web Audio AnalyserNode + word-boundary lip-sync."
+    "latestVersion":  "7.2.4",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.4.exe",
+    "notes":  "v7.2.4 Vision 3D Mouth, Eye \u0026 Blink Fix: fixed Windows Direct3D11 WebGL smoothstep bug so Vision\u0027s mouth cavity, teeth, and jaw open/close clearly with live voice lip-sync, plus sharper eye tracking and natural blinking."
 }
