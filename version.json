@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.1.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.1.0.exe",
-    "notes":  "v8.1.0: Upgraded installer to native Windows NSIS Setup Wizard (like Ultron Setup) with real Add/Remove Programs Uninstall JARVIS.exe, clean folder layout, and silent one-click auto-updates."
+    "latestVersion":  "8.1.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.1.1.exe",
+    "notes":  "v8.1.1: Upgraded NSIS Uninstaller to switch out of install directory, remove Desktop shortcuts from both Local \u0026 OneDrive Desktop, and completely delete the entire JARVIS folder with retry cleanup."
 }
