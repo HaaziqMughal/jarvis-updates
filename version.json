@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.2.2",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.2.exe",
-    "notes":  "v7.2.2 3D Vision Head Precision Update: dead-centered 3D head \u0026 neck pivot, live moving eyes/pupils tracking gaze left/right/up/down, clear natural eye blinking, and stronger speech-synced 3D mouth \u0026 jaw movement."
+    "latestVersion":  "7.2.3",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.3.exe",
+    "notes":  "v7.2.3 Vision Exact Centering, Blink \u0026 Live Audio Lip-Sync: pixel-measured dead-center Vision face framing, exact eye blinking \u0026 iris tracking, and real-time Web Audio AnalyserNode + word-boundary lip-sync."
 }
