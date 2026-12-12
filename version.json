@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.0.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.0.0.exe",
-    "notes":  "v8.0.0: Linked circular floating orb with live resize \u0026 Vision 3D head sync, instant Chrome App Mode native voice (Hindi + English male default), zero-latency Vision lip-sync, authentic J.A.R.V.I.S. \u0026 V.I.S.I.O.N. humor, instant app open/close, full hands-free self-control, clean folder layout, and self-deleting uninstaller."
+    "latestVersion":  "8.0.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.0.1.exe",
+    "notes":  "v8.0.1: Removed white arc border artifact on floating orb and enlarged default floating orb 2x (520px, adjustable 240px-720px)."
 }
