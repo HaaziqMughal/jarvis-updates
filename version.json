@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.2.7",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.7.exe",
-    "notes":  "v7.2.7 Unified Multilingual Vision Voice: Vision now keeps the exact same exclusive voice (en-AU-WilliamMultilingualNeural) across English, Hindi, Urdu, and Hinglish without switching to another speaker."
+    "latestVersion":  "7.3.0",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.3.0.exe",
+    "notes":  "v7.3.0 Self-App Control (Tool #51): tell J.A.R.V.I.S./Vision by voice or text to control its own app live — switch between Vision Theme and J.A.R.V.I.S. Theme, change HUD colors (red, gold, cyan, purple, emerald, etc.), rename itself, toggle voice/SFX/freedom mode, or open Settings, About App, Tools Menu, and drawers."
 }
