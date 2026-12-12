@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.0.2",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.0.2.exe",
-    "notes":  "v8.0.2: Fixed Access Denied error when updating over hidden internal files (package-lock.json, server.mjs, etc.) and auto-closes running JARVIS.exe cleanly before extracting."
+    "latestVersion":  "8.1.0",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.1.0.exe",
+    "notes":  "v8.1.0: Upgraded installer to native Windows NSIS Setup Wizard (like Ultron Setup) with real Add/Remove Programs Uninstall JARVIS.exe, clean folder layout, and silent one-click auto-updates."
 }
