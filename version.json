@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.2.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.1.exe",
-    "notes":  "v7.2.1 Real 3D Vision Head: anchored WebGL 3D sculpted Vision head (zero floating) that turns smoothly in all 3D directions (left/right/up/down), real-time 3D facial expressions (happy, sad, angry, emotional, curious), natural eye blinking, speech-synced 3D jaw/lips, and dynamic 3D lighting."
+    "latestVersion":  "7.2.2",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.2.exe",
+    "notes":  "v7.2.2 3D Vision Head Precision Update: dead-centered 3D head \u0026 neck pivot, live moving eyes/pupils tracking gaze left/right/up/down, clear natural eye blinking, and stronger speech-synced 3D mouth \u0026 jaw movement."
 }
