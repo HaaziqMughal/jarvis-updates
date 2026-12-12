@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.2.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.0.exe",
-    "notes":  "v7.2.0 Vision Theme Update: new Vision Theme with crimson \u0026 Mind Stone gold styling, automatic V.I.S.I.O.N. branding \u0026 logo, realistic animated Vision portrait (speech-synced mouth \u0026 jaw movement, organic head motion, natural eye blinking, Mind Stone pulse), and exclusive auto-ON/auto-OFF Vision voice."
+    "latestVersion":  "7.2.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.1.exe",
+    "notes":  "v7.2.1 Real 3D Vision Head: anchored WebGL 3D sculpted Vision head (zero floating) that turns smoothly in all 3D directions (left/right/up/down), real-time 3D facial expressions (happy, sad, angry, emotional, curious), natural eye blinking, speech-synced 3D jaw/lips, and dynamic 3D lighting."
 }
