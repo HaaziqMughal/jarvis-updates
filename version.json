@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.2.4",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.4.exe",
-    "notes":  "v7.2.4 Vision 3D Mouth, Eye \u0026 Blink Fix: fixed Windows Direct3D11 WebGL smoothstep bug so Vision\u0027s mouth cavity, teeth, and jaw open/close clearly with live voice lip-sync, plus sharper eye tracking and natural blinking."
+    "latestVersion":  "7.2.5",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.2.5.exe",
+    "notes":  "v7.2.5 Critical WebGL Link Fix: added matching precision mediump float to Vision3DHead vertex shader (verified in Edge WebGL: hasProgram=true, glErr=0) so 3D head turns, eye tracking, eye blinking, facial expressions, and live audio lip-sync now render live!"
 }
