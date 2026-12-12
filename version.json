@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.0.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.0.1.exe",
-    "notes":  "v8.0.1: Removed white arc border artifact on floating orb and enlarged default floating orb 2x (520px, adjustable 240px-720px)."
+    "latestVersion":  "8.0.2",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.0.2.exe",
+    "notes":  "v8.0.2: Fixed Access Denied error when updating over hidden internal files (package-lock.json, server.mjs, etc.) and auto-closes running JARVIS.exe cleanly before extracting."
 }
