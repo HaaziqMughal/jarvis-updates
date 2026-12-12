@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.3.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.3.0.exe",
-    "notes":  "v7.3.0 Self-App Control (Tool #51): tell J.A.R.V.I.S./Vision by voice or text to control its own app live — switch between Vision Theme and J.A.R.V.I.S. Theme, change HUD colors (red, gold, cyan, purple, emerald, etc.), rename itself, toggle voice/SFX/freedom mode, or open Settings, About App, Tools Menu, and drawers."
+    "latestVersion":  "7.3.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.3.1.exe",
+    "notes":  "v7.3.1 Cosmic Starfield Theme Transitions: 3-second black-sky 3D starfield warp animation on every color switch, custom Mind Stone Synthesis awakening animation for J.A.R.V.I.S. -\u003e V.I.S.I.O.N., and custom Stark Core Restoration animation for V.I.S.I.O.N. -\u003e J.A.R.V.I.S."
 }
