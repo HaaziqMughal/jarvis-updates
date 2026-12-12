@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "7.1.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.1.0.exe",
-    "notes":  "Major v7.1.0 MK-X Solaris Premium Edition: 100% rebuilt Split-Cockpit HUD, 3D Volumetric Hologram Orb with plasma sparks \u0026 shockwaves, smooth slide-up Tools \u0026 Options dock, spring animations on every option, 50 Windows/Desktop computer-operating tools, and ultrafast Gemini failover."
+    "latestVersion":  "7.1.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v7.1.1.exe",
+    "notes":  "v7.1.1 Full Dynamic Theme Sync: changing the HUD theme color now transforms 100% of the app — all buttons, primary CTAs, sidebar rails, telemetry cards, pull-up dock, response cards, scanlines, and the entire 3D hologram orb."
 }
