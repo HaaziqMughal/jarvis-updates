@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.1.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.1.1.exe",
-    "notes":  "v8.1.1: Upgraded NSIS Uninstaller to switch out of install directory, remove Desktop shortcuts from both Local \u0026 OneDrive Desktop, and completely delete the entire JARVIS folder with retry cleanup."
+    "latestVersion":  "8.1.2",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.1.2.exe",
+    "notes":  "v8.1.2: Scaled Vision 3D Head \u0026 rings in floating orb to match the full size of the J.A.R.V.I.S. orb."
 }
