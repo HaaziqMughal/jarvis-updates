@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.4.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.0.exe",
-    "notes":  "v8.4.0: Enhanced Hindi \u0026 Hinglish listening and speaking — automatic male Hindi/Multilingual speech for Devanagari replies (no silent English-only browser voices), expanded Hindi/Hinglish 3-alternative speech scoring, Devanagari fast-path commands, and instant Hindi/Hinglish voice mode switching."
+    "latestVersion":  "8.4.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.1.exe",
+    "notes":  "v8.4.1: Switched all Hindi \u0026 Urdu speech exclusively to crisp Indian male voices (hi-IN-MadhurNeural \u0026 ur-IN-SalmanNeural), blocked female Chrome Hindi voice fallback, pre-warmed Hindi male TTS on boot, and fixed Vision mode broken AU voice."
 }
