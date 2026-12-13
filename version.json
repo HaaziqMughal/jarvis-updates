@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.3.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.3.1.exe",
-    "notes":  "v8.3.1 Hotfix: Released exclusive MediaStream mic lock so Chrome SpeechRecognition listens cleanly at all times while keeping 3-alternative accuracy scoring, fast 60ms restarts, and phonetic recovery."
+    "latestVersion":  "8.4.0",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.0.exe",
+    "notes":  "v8.4.0: Enhanced Hindi \u0026 Hinglish listening and speaking — automatic male Hindi/Multilingual speech for Devanagari replies (no silent English-only browser voices), expanded Hindi/Hinglish 3-alternative speech scoring, Devanagari fast-path commands, and instant Hindi/Hinglish voice mode switching."
 }
