@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.2.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.2.1.exe",
-    "notes":  "v8.2.1: Switched all default Gemini models \u0026 Optical Vision fallbacks from deprecated gemini-2.0-flash / gemini-2.5-flash to gemini-3.8-flash + gemini-3.5-flash-lite over the Interactions API."
+    "latestVersion":  "8.2.2",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.2.2.exe",
+    "notes":  "v8.2.2: Fixed \u0027stop\u0027 commands triggering Windows media stop instead of stopping AI speech/tasks, and prioritized AI Mute/Unmute over system volume mute."
 }
