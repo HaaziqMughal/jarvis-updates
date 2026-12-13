@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.4.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.1.exe",
-    "notes":  "v8.4.1: Switched all Hindi \u0026 Urdu speech exclusively to crisp Indian male voices (hi-IN-MadhurNeural \u0026 ur-IN-SalmanNeural), blocked female Chrome Hindi voice fallback, pre-warmed Hindi male TTS on boot, and fixed Vision mode broken AU voice."
+    "latestVersion":  "8.4.2",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.2.exe",
+    "notes":  "v8.4.2: Locked Hindi \u0026 Urdu speech strictly to male voices (blocked female Multilingual browser voices like Ava/Emma/Google Hindi, added EdgeTTS socket retry, and enabled Gemini Male Charon/Orus fallback if Edge fails)."
 }
