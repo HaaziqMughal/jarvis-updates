@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.3.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.3.0.exe",
-    "notes":  "v8.3.0: 10x better always-listening engine — always-warm AEC/noise-suppressed mic pre-amp, 0ms post-speech deaf gap with live barge-in, 3-alternative speech scoring, deduplicated sentence dispatch, and expanded phonetic command recovery."
+    "latestVersion":  "8.3.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.3.1.exe",
+    "notes":  "v8.3.1 Hotfix: Released exclusive MediaStream mic lock so Chrome SpeechRecognition listens cleanly at all times while keeping 3-alternative accuracy scoring, fast 60ms restarts, and phonetic recovery."
 }
