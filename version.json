@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.5.1",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.5.1.exe",
-    "notes":  "v8.5.1: Ensures each JARVIS install uses its own server version on port 3141 so OneDrive test runs never block AppData auto-update checks, keeps J.A.R.V.I.S. as default mode, and keeps Floating Orb OFF by default."
+    "latestVersion":  "8.5.2",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.5.2.exe",
+    "notes":  "v8.5.2: Eliminated 5-minute GitHub raw CDN cache delay during auto-update checks (now checks uncached GitHub API first), fixed OneDrive vs AppData port 3141 isolation, keeps J.A.R.V.I.S. default mode, and keeps Floating Orb OFF by default."
 }
