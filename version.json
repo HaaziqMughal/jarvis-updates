@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.4.3",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.3.exe",
-    "notes":  "v8.4.3: Fixed NSIS uninstaller leaving behind the empty JARVIS parent folder — replaced redirected timeout command with a detached %TEMP% cleanup script using ping wait and Start-In= so the entire JARVIS directory is completely deleted."
+    "latestVersion":  "8.4.4",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.4.exe",
+    "notes":  "v8.4.4: Fixed auto-update leaving the old JARVIS Chrome app window and backend Node server open — installer now cleanly closes all JARVIS.exe, port 3141 server, WebView2 orb, and app-window-profile browser processes before updating and relaunching."
 }
