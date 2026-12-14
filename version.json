@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.4.2",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.2.exe",
-    "notes":  "v8.4.2: Locked Hindi \u0026 Urdu speech strictly to male voices (blocked female Multilingual browser voices like Ava/Emma/Google Hindi, added EdgeTTS socket retry, and enabled Gemini Male Charon/Orus fallback if Edge fails)."
+    "latestVersion":  "8.4.3",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.4.3.exe",
+    "notes":  "v8.4.3: Fixed NSIS uninstaller leaving behind the empty JARVIS parent folder — replaced redirected timeout command with a detached %TEMP% cleanup script using ping wait and Start-In= so the entire JARVIS directory is completely deleted."
 }
