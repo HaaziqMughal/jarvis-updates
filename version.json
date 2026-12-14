@@ -1,5 +1,5 @@
 {
-    "latestVersion":  "8.5.0",
-    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.5.0.exe",
-    "notes":  "v8.5.0: Set default mode to J.A.R.V.I.S., set the Floating Orb OFF by default at startup (toggles cleanly on-demand via the FLOAT button, voice, or tray menu and stays linked to the app), and includes clean process shutdown + full-folder uninstaller."
+    "latestVersion":  "8.5.1",
+    "downloadUrl":  "https://github.com/HaaziqMughal/jarvis-updates/raw/main/JARVIS-Setup-v8.5.1.exe",
+    "notes":  "v8.5.1: Ensures each JARVIS install uses its own server version on port 3141 so OneDrive test runs never block AppData auto-update checks, keeps J.A.R.V.I.S. as default mode, and keeps Floating Orb OFF by default."
 }
